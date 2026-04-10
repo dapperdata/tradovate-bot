@@ -1,0 +1,4 @@
+# Optional configuration for selectors and other preferences
+selectors:
+  buy: "text=/Buy/i"
+  sell: "text=/Sell/i"
